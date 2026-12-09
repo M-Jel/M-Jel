@@ -1,6 +1,6 @@
 ## Hi, I'm Mossab
 
-I like building models end to end: getting the data right, training, then checking honestly how well
+I like building models end to end <-> getting the data right <-> training -> checking honestly how well
 it works. 
 
 ```python
