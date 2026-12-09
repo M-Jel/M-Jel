@@ -8,7 +8,7 @@ class Mossab:
 ```
 
 I like building models end to end: getting the data right, training, then checking honestly how well
-it works. Right now that means sign language recognition, NLP and computer vision.
+it works. 
 
 ### Tools
 
