@@ -1,14 +1,14 @@
 ## Hi, I'm Mossab
 
+I like building models end to end: getting the data right, training, then checking honestly how well
+it works. 
+
 ```python
 class Mossab:
     interests = ["AI", "NLP", "computer vision", "model evaluation"]
     working_on = "Real-time sign language recognition (PyTorch)"
     background = "Backend engineering intern at Archipad (C# / .NET, summer 2026)"
 ```
-
-I like building models end to end: getting the data right, training, then checking honestly how well
-it works. 
 
 ### Tools
 
